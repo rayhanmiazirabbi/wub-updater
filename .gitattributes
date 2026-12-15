@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+# Keep consumers' vendor/ lean: Composer dist archives ship src/ only.
+/tests export-ignore
+/.github export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/phpcs.xml.dist export-ignore
+/phpstan.neon.dist export-ignore
+/phpunit.xml.dist export-ignore
+/CHANGELOG.md export-ignore
